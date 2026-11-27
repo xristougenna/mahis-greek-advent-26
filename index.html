@@ -256,7 +256,7 @@ async function openDay(day){
  const questionRow=el('div','question-row');
  const question=el('p','question',task.question);
  questionRow.append(question);
- if(task.help){
+ if(false && task.help){
   const helpBtn=el('button','help-toggle','💡 Βοήθεια');helpBtn.type='button';helpBtn.setAttribute('aria-expanded','false');
   questionRow.append(helpBtn);
   taskEl.append(questionRow);
